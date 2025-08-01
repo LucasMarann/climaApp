@@ -1,0 +1,92 @@
+.card {
+  background: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s ease-in-out;
+  overflow: hidden;
+}
+.card:hover {
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
+}
+.content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+}
+.avatarWrap {
+  background: #dbeafe;
+  border-radius: 9999px;
+  padding: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 0.75rem;
+}
+.avatarIcon {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: #2563eb;
+}
+.name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+.registered {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin: 0;
+}
+.deleteBtn {
+  background: transparent;
+  border: none;
+  color: #ef4444;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.deleteBtn:hover {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.detailRow {
+  display: flex;
+  align-items: center;
+  color: #4b5563;
+  gap: 0.5rem;
+}
+.detailRow svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.linkBtn {
+  display: block;
+  text-align: center;
+  background: #2563eb;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.2s;
+  margin-top: 1rem;
+}
+.linkBtn:hover {
+  background: #1d4ed8;
+}

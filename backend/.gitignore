@@ -1,0 +1,3 @@
+# sobrescreve apenas para o backend
+.env
+node_modules/

@@ -1,0 +1,92 @@
+.root {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #eff6ff, #e0e7ff);
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.header {
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid #e5e7eb;
+}
+.headerInner {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 1rem;
+  height: 4rem;
+  display: flex;
+  align-items: center;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.logoIcon {
+  width: 2rem;
+  height: 2rem;
+  color: #2563eb;
+}
+.logoText {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.sidebar {
+  width: 16rem;
+  background: #ffffff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.navList {
+  list-style: none;
+  margin: 0;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+}
+.navIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+.navLabel {
+  font-size: 1rem;
+}
+.navLinkActive {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.navLinkInactive {
+  color: #374151;
+}
+.navLinkInactive:hover {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.main {
+  flex: 1;
+  padding: 2rem;
+  width: calc(100% - 16rem);
+}

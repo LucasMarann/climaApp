@@ -1,0 +1,17 @@
+# node_modules de todos os subprojetos
+**/node_modules/
+
+# locks
+**/package-lock.json
+**/yarn.lock
+
+# arquivos de ambiente
+**/.env
+
+# logs
+**/*.log
+
+# IDEs e sistema
+.DS_Store
+*.swp
+.vscode/
