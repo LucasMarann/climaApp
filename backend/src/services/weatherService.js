@@ -1,5 +1,5 @@
 const axios = require('axios');
-const API_KEY = '8474e6713e5d499c87d10019250108';
+const API_KEY = process.env.WEATHER_API_KEY;
 
 async function fetchWeather(city) {
   const url = `http://api.weatherapi.com/v1/forecast.json`;
